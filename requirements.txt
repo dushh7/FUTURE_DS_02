@@ -1,0 +1,70 @@
+FUTURE INTERNS – DATA SCIENCE & ANALYTICS
+
+TASK 2 – CUSTOMER RETENTION & CHURN ANALYSIS
+
+PROJECT TITLE:
+Customer Retention & Churn Analysis
+
+DESCRIPTION:
+This project focuses on analyzing customer churn behavior and identifying the key factors affecting customer retention in a subscription-based business environment.
+
+The analysis was performed using Python and Power BI. The dataset was cleaned, processed, and analyzed to understand customer behavior, retention trends, contract patterns, internet service usage, customer lifetime trends, and churn drivers.
+
+OBJECTIVES:
+- Analyze customer churn patterns
+- Identify retention drivers
+- Understand customer lifetime trends
+- Generate actionable business insights
+- Create an interactive dashboard for business decision-making
+
+TOOLS USED:
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Power BI
+- Jupyter Notebook
+- GitHub
+
+DATASET USED:
+Telco Customer Churn Dataset
+Source:
+https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+KEY ANALYSIS PERFORMED:
+1. Customer Churn Distribution
+2. Contract Type vs Churn Analysis
+3. Internet Service vs Churn Analysis
+4. Monthly Charges Analysis
+5. Customer Tenure Distribution
+6. Retention Trend Analysis
+
+KEY INSIGHTS:
+- Customers with month-to-month contracts showed the highest churn rates.
+- Long-term contracts significantly improved customer retention.
+- Fiber optic customers exhibited relatively higher churn behavior.
+- Customers with high monthly charges were more likely to leave.
+- Customers with shorter tenure were more vulnerable to churn.
+
+BUSINESS RECOMMENDATIONS:
+- Encourage customers to choose long-term contracts.
+- Improve onboarding experience for new customers.
+- Review pricing strategies for high monthly charge customers.
+- Improve service quality for fiber optic users.
+- Introduce customer loyalty and retention programs.
+
+DELIVERABLES:
+- Power BI Dashboard
+- Churn Analysis Report
+- Data Visualizations
+- Business Insights & Recommendations
+- GitHub Repository
+
+GITHUB REPOSITORY NAME:
+FUTURE_DS_02
+
+INTERNSHIP:
+Future Interns – Data Science & Analytics Internship Program
+
+CONCLUSION:
+This project helped in understanding how data analytics can be used to solve real-world business problems related to customer retention and churn management. The project also strengthened skills in data cleaning, visualization, dashboard creation, and business insight generation.
